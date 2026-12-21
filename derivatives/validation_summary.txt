@@ -1,0 +1,8 @@
+--- Validation Summary ---
+Total issues: 1705
+By severity:
+  INFO: 1705
+By validator:
+  dandi: 1705
+By standard:
+  DANDI-LAYOUT: 1705
